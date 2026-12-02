@@ -63,7 +63,7 @@ rm -rf ~/Library/Screen\ Savers/FlipClock.saver
 
 - 版本号保存在根目录的 [`VERSION`](VERSION)，格式为语义化版本 `MAJOR.MINOR.PATCH`。
 - **每次发布递增最后一位（小版本号）**：`1.0.0 → 1.0.1 → 1.0.2`。
-- 当前状态：已发布 `1.0.2`；`VERSION` 已递增到 `1.0.3`，供下一次发布使用。
+- 当前状态：已发布 `1.0.3`；`VERSION` 已递增到 `1.0.4`，供下一次发布使用。
 - 发布命令：
 
 ```sh
@@ -128,4 +128,4 @@ VERSION
 
 作者：Zhang Yonglei
 Copyright © 2026 Zhang Yonglei
-最后编辑：2026-12-02 21:24
+最后编辑：2026-12-02 21:42

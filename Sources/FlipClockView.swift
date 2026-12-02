@@ -172,9 +172,7 @@ final class FlipClockView: NSView {
         rebuildCards(count: display.digits.count)
         rebuildLayout(force: false)
 
-        let animate = animated
-            && preferences.flipAnimation
-            && !NSWorkspace.shared.accessibilityDisplayShouldReduceMotion
+        let animate = animated && preferences.flipAnimation
 
         if !animate || !transitions.isEmpty {
             finishTransitions()
